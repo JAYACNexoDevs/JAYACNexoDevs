@@ -6,6 +6,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jos%C3%A9-alberto-yair-%C3%A1ngeles-conde-17a540123/)
 [![Email](https://img.shields.io/badge/Email-pospp43%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pospp43@gmail.com)
+[![Portafolio](https://img.shields.io/badge/Portafolio-jayacnexodevs.github.io-24292F?style=for-the-badge&logo=githubpages&logoColor=white)](https://jayacnexodevs.github.io)
 ![Ubicación](https://img.shields.io/badge/Estado_de_M%C3%A9xico-Disponible_para_remoto-2EA043?style=for-the-badge&logo=googlemaps&logoColor=white)
 
 </div>
