@@ -30,6 +30,16 @@ Ingeniero en Sistemas Computacionales con **más de 7 años** construyendo softw
 
 Uso la IA como un **equipo de ingeniería con roles, reglas y evidencia**, no como un autocompletado.
 
+```mermaid
+flowchart LR
+  I["📋 Issue"] --> A["🔎 Analizador<br/>criterios verificables"]
+  A --> W["🛠️ Implementador<br/>rama exclusiva + PR"]
+  W --> V["✅ Validador independiente<br/>pruebas y evidencia local"]
+  V -->|Correcciones| W
+  V -->|Aprobado| C["🔀 Coordinador<br/>merge a main"]
+  C --> X["🏁 Issue cerrado"]
+```
+
 | Qué hago | Cómo lo hago |
 |---|---|
 | **Flujo agéntico propio: Agent Workflow Playbook** | Metodología que escribí para llevar cambios del **issue a `main`**. Roles separados de **analizador, implementador, validador y coordinador**. Rama exclusiva por issue, PR con `Closes #N` y estados por etiquetas (`cycle:*`, `pr:*`). Ningún agente valida ni integra su propio cambio. |
@@ -132,6 +142,12 @@ Uso la IA como un **equipo de ingeniería con roles, reglas y evidencia**, no co
 
 Plataforma de punto de venta con **API REST en Laravel**, app móvil, **panel web multi-tenant** y **microservicio de analítica e IA**. Proyecto de equipo con más de 1,800 commits; mis aportes (160+ commits):
 
+<p align="center">
+  <img src="assets/pos-web.jpg" alt="POS: personalización de marca en la versión web, tema oscuro" width="66%" />
+  <img src="assets/pos-mobile.jpg" alt="POS: la misma pantalla en la app móvil" width="29%" />
+  <br><sub>Tokens neutros y temas por color de acento que implementé, en web y móvil.</sub>
+</p>
+
 - **Inventario:** kardex por producto con auditoría de movimientos, ajustes clasificados y valorizados, y **reportes de merma con exportación**.
 - **Seguridad:** escáner de **SQL raw inseguro en CI**, validación y saneamiento de archivos subidos, saneamiento de logs de proveedores, **redacción de PII antes de llamar al LLM** y alcance por tienda en operaciones sensibles (pruebas negativas cross-tenant).
 - **Calidad y arquitectura:** **contratos OpenAPI validados** para backend, app y panel. Extracción de lógica a **capa de servicios** (pedidos, reembolsos, reportes, restaurante). **Correlation IDs** para observabilidad.
@@ -163,6 +179,12 @@ Dos motores de trading (**650+ commits** en el principal), diseñados para **no 
 
 Sistema completo para un negocio real (**150 commits, autor único**):
 
+<p align="center">
+  <img src="assets/mobilproject-resumen.png" alt="MobilProject: panel de resumen del negocio" width="39%" />
+  <img src="assets/mobilproject-login.png" alt="MobilProject: pantalla de acceso, tema oscuro" width="56%" />
+  <br><sub>Panel de resumen y pantalla de acceso (entorno de demostración, datos ficticios).</sub>
+</p>
+
 - Inventario con **kardex permanente y costo promedio**, ventas mixtas, anticipos, cortes de caja, garantías, códigos de barras y venta con escáner.
 - Recepción de reparaciones con **contratos PDF versionados**, evidencia de firma, presupuesto y entrega; despiece de equipos con autorización por otra persona.
 - **Auditoría inalterable protegida con permisos y triggers de MySQL**: la aplicación no puede editar ni borrar el historial.
@@ -172,6 +194,14 @@ Sistema completo para un negocio real (**150 commits, autor único**):
 `JavaScript` `Python` `Whisper` `Blender` `Claude Code` `Docker`
 
 Ecosistema propio para producir contenido de extremo a extremo (**250+ commits** entre los repositorios):
+
+<p align="center">
+  <img src="assets/videos-2d-estilos.jpg" alt="Misma escena renderizada en 8 estilos 2D" width="100%" />
+  <br><sub>La misma escena en 8 estilos 2D generados por el motor.</sub>
+  <br><br>
+  <img src="assets/videos-3d-estilos.jpg" alt="Misma escena renderizada en 8 looks 3D con Blender" width="100%" />
+  <br><sub>Y en 8 looks 3D renderizados con Blender.</sub>
+</p>
 
 - **Estudio 2D/3D:** app web que convierte una voz y un guion en un **video animado narrado en MP4**. Marcas de tiempo con Whisper, tomas 2D y 3D (Blender), música, efectos y metadatos para YouTube y Shorts.
 - **Editor IA:** edita un video grabado hablando. Elige la mejor toma contra el guion, quita silencios y muletillas, limpia la voz, pone subtítulos animados y entrega 3 shorts, miniaturas y metadatos por red.
