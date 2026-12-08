@@ -1,10 +1,8 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="José Alberto Yair Ángeles Conde · Desarrollador Full Stack, Back-End PHP (Laravel) y Python, líder técnico y desarrollo con agentes de IA" width="100%" />
+</p>
+
 <div align="center">
-
-# Hola, soy José Alberto Yair Ángeles Conde 👋
-
-### Desarrollador Full Stack · Back-End PHP (Laravel) y Python (Django / FastAPI) · Líder técnico · Desarrollo con IA y agentes
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=720&lines=Full+Stack+Developer+%C2%B7+7%2B+a%C3%B1os+en+producci%C3%B3n;Laravel+%C2%B7+Django+%C2%B7+FastAPI+%C2%B7+TypeScript;Desarrollo+con+agentes+de+IA%3A+Claude+Code+%2B+Codex;Del+issue+al+PR%2C+con+validaci%C3%B3n+independiente" alt="Typing SVG" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jos%C3%A9-alberto-yair-%C3%A1ngeles-conde-17a540123/)
 [![Email](https://img.shields.io/badge/Email-pospp43%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pospp43@gmail.com)
@@ -23,6 +21,49 @@ Ingeniero en Sistemas Computacionales con **más de 7 años** construyendo softw
 - 🤖 **Desarrollo con IA todos los días.** Orquesto agentes y subagentes de código (Claude Code y Codex), diseño skills reutilizables y llevo cada cambio del issue al PR con validación independiente.
 - 🧪 Me importa la calidad medible: pruebas automatizadas, contratos OpenAPI, CI, pruebas de carga, observabilidad y seguridad desde el diseño.
 - 📈 **Más de 1,400 commits** en los últimos proyectos, casi todos en repositorios privados de organizaciones. Puedo mostrar el código y las demos en una entrevista.
+
+```php
+<?php
+
+namespace JAYACNexoDevs;
+
+final class JoseAngeles extends Developer
+{
+    public array $busco = ['Back-End', 'Full Stack', 'Tech Lead'];
+    public string $modalidad = 'Remoto';
+
+    public function stack(): array
+    {
+        return [
+            'diario'  => ['PHP 8', 'Laravel', 'CakePHP', 'MySQL', 'Redis', 'Docker'],
+            'también' => ['Python', 'Django', 'FastAPI', 'PostgreSQL', 'TypeScript', 'React Native'],
+            'ia'      => ['Claude Code', 'Codex', 'agentes y subagentes', 'skills propias'],
+        ];
+    }
+
+    public function reglas(): array
+    {
+        return [
+            'Nadie valida ni integra su propio cambio, tampoco un agente.',
+            'Si la prueba no se ejecutó, no se dice que pasó.',
+            'Un issue, un PR completo: nada de entregas a medias.',
+            'Cada tarea va al modelo más barato que la hace bien.',
+        ];
+    }
+}
+```
+
+## 📊 En números
+
+<table>
+  <tr>
+    <td align="center" width="20%"><h2>7+</h2><sub>años construyendo<br/>software en producción</sub></td>
+    <td align="center" width="20%"><h2>7</h2><sub>desarrolladores liderados<br/>en Grupo Panamotors</sub></td>
+    <td align="center" width="20%"><h2>1,400+</h2><sub>commits míos<br/>en 16 repositorios</sub></td>
+    <td align="center" width="20%"><h2>5</h2><sub>servicios en mi sandbox<br/>Docker de EnviaFlores</sub></td>
+    <td align="center" width="20%"><h2>4</h2><sub>roles de agentes en mi<br/>flujo del issue a main</sub></td>
+  </tr>
+</table>
 
 ---
 
@@ -55,78 +96,47 @@ flowchart LR
 
 ## 🛠️ Stack técnico
 
-**Back-End**
+<p>
+  <img src="https://skillicons.dev/icons?i=php,laravel,py,django,fastapi,nodejs&theme=dark" alt="Back-End: PHP, Laravel, Python, Django, FastAPI, Node.js" /><br/>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,tauri&theme=dark" alt="Front-End y móvil: TypeScript, JavaScript, React Native, Next.js, Tailwind CSS, Tauri" /><br/>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,redis,docker,aws,githubactions,linux,nginx&theme=dark" alt="Datos e infraestructura: MySQL, PostgreSQL, SQLite, Redis, Docker, AWS, GitHub Actions, Linux, Nginx" /><br/>
+  <img src="https://skillicons.dev/icons?i=grafana,prometheus,sentry,blender&theme=dark" alt="Observabilidad y más: Grafana, Prometheus, Sentry, Blender" />
+</p>
 
-![PHP](https://img.shields.io/badge/PHP_8-777BB4?style=flat-square&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![CakePHP](https://img.shields.io/badge/CakePHP-D33C43?style=flat-square&logo=cakephp&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django_%2F_DRF-092E20?style=flat-square&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white)
+**También:** CakePHP · Django REST Framework · OpenAPI · PHPUnit / Pest · Pytest · Locust · Jira · Whisper.
 
-**Front-End y móvil**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React Native](https://img.shields.io/badge/React_Native_%2F_Expo-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri_(Rust)-24C8DB?style=flat-square&logo=tauri&logoColor=white)
-![Blade](https://img.shields.io/badge/Blade-F05340?style=flat-square&logo=laravel&logoColor=white)
-
-**Bases de datos**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-
-**DevOps, cloud y calidad**
-
-![Docker](https://img.shields.io/badge/Docker_%2F_Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-![Sentry](https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Locust](https://img.shields.io/badge/Locust_(carga)-2C8C3C?style=flat-square)
-![PHPUnit](https://img.shields.io/badge/PHPUnit_%2F_Pest-3C9CD7?style=flat-square&logo=php&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
-
-**Inteligencia artificial**
+**Inteligencia artificial:**
 
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
 ![Codex](https://img.shields.io/badge/Codex-412991?style=flat-square&logo=openai&logoColor=white)
 ![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
-![Whisper](https://img.shields.io/badge/Whisper-412991?style=flat-square&logo=openai&logoColor=white)
 ![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
-![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
 ![Agentes](https://img.shields.io/badge/Agentes_y_subagentes-6E40C9?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills_propias-6E40C9?style=flat-square)
 ![Prompt engineering](https://img.shields.io/badge/Prompt_engineering-6E40C9?style=flat-square)
 
 ---
 
-## 💼 Experiencia
+## 💼 Experiencia y trayectoria
 
-| Periodo | Puesto | Empresa |
-|---|---|---|
-| 11/2023 – hoy | **Desarrollador Full Stack** (remoto) | EnviaFlores.com |
-| 06/2019 – 11/2023 | **Líder técnico y Desarrollador Back-End** (equipo de 7) | Grupo Panamotors |
-| 12/2017 – 06/2019 | Subjefe de Sistemas | Walmart de México (Bodega Aurrerá) |
-| 01/2017 – 09/2017 | Desarrollador Web Jr | Iacsitec |
+```mermaid
+timeline
+    2017 : Iacsitec · Desarrollador Web Jr
+         : Walmart de México · Subjefe de Sistemas
+    2019 : Grupo Panamotors · Líder técnico de 7 devs
+         : ERP con Django, Laravel y AWS
+    2023 : EnviaFlores.com · Full Stack remoto
+    2026 : Agent Workflow Playbook · desarrollo con agentes
+         : POS multi-tenant · Aurora Trading · Estudio de video con IA
+```
 
-**EnviaFlores.com**
+**EnviaFlores.com** · Desarrollador Full Stack · 11/2023 – hoy · Remoto
 - Desarrollo y mantengo el backend de la tienda en línea con **PHP, Laravel, CakePHP y MySQL**, integrado con los servicios de pagos, finanzas y procesamiento de pedidos.
 - Construí un **sandbox local aislado en Docker** que levanta **5 servicios** del ecosistema con MySQL, Redis y daemon de colas propios. Sirve para probar cambios sin tocar bases ni redes remotas.
 - Diseñé **pruebas de carga con Locust** que simulan los flujos completos de Web y App: registro, catálogo, carrito, ventanas de entrega, orden y pago.
 - Uso agentes de IA para análisis de issues, implementación, revisión de código y comparación de respuestas HTTP entre ramas.
 
-**Grupo Panamotors**
+**Grupo Panamotors** · Líder técnico y Desarrollador Back-End · 06/2019 – 11/2023
 - Lideré a **7 desarrolladores** en el ERP interno: requerimientos con las áreas de negocio, tareas en Jira y revisión de código.
 - Desarrollé módulos con **Python, Django, DRF y PostgreSQL**, y con **PHP, Laravel y MySQL**. Diseñé **APIs REST** para integrar el ERP con otros sistemas internos.
 - Administré la infraestructura en **AWS** (EC2, S3, Route 53, IAM, Certificate Manager, Load Balancer) y contenericé servicios con Docker.
